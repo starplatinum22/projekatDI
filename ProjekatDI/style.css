@@ -21,12 +21,12 @@ body {
 
 .naslov {
     height: 100vh;
+    position: relative;
     background: url("AAAABb9qsBQH91gC1wPelidMCUJT_0RXlnID3UhJOGN8qqky8RrYz8DwjyPrdg7Khfxjsj2njd_d4LGs3aU2D8JE_bGQFq1S51-bDxd6.jpg") no-repeat center center/cover;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    text-align: center;
     
 }
 .naslov::after {
