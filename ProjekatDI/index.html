@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Steel Ball Run Premiere RSVP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Anton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="main-header">
+        <img class="jojo" src="Group 8.png" alt="">
+        <nav class="nav">
+        <a href="">Home </a>
+        <a href="">About </a>
+        <a href="">Event Info</a>
+    </nav>
+    </header>
+
+    <div class="naslov">
+        <h1>STEEL BALL RUN</h1>
+        <h2>ZA WAURDO PREMIERE EVENT</h2>
+        
+    </div>
+
+    <div class="eventinfo">
+        <h2>The Race Begins...</h2>
+        <p>
+            Join us for the exclusive premiere of JoJo’s Bizarre Adventure:
+            Steel Ball Run.
+        </p>
+
+        <div class="details">
+            <div class="date">
+                <h3>Date</h3>
+                <p>March 19, 2026</p>
+            </div>
+            <div class="location">
+                <h3>Location</h3>
+                <p>Pacific beach, San Diego</p>
+            </div>
+            <div class="dresscode">
+                <h3>Dress Code</h3>
+                <p>Bizarre Western Elegance</p>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="rsvp">
+        <h2>RSVP NOW</h2>
+
+        <form>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address" >
+
+            <select >
+                <option value="">Will you attend?</option>
+                <option value="yes">Yes, I'll race!</option>
+                <option value="no">No, I can't make it</option>
+            </select>
+
+            <button >CONFIRM ATTENDANCE</button>
+        </form>
+    </div>
+    <footer>
+    <div class="footer">
+        <div class="footerlogo">
+            <img src="JoJo's_Bizarre_Adventure_logo.png" alt="Steel Ball Run Logo">
+        </div>
+        
+
+        <div class="footerlinks">
+            <a href="">Home</a>
+            <a href="">Event Info</a>
+            <a href="">RSVP</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="footersocials">
+            <a href=""><img src="https://upload.wikimedia.org/wikipedia/commons/5/57/X_logo_2023_%28white%29.png" alt=""></a>
+            <a href=""><img src="image-removebg-preview (5).png" alt=""></a>
+            <a href=""><img src="discord-white-icon.webp" alt=""></a>
+        </div>
+
+        <p class="footercredit">
+            © 2026 Steel Ball Run | Made with ❤️ in JoJo Style
+        </p>
+    </div>
+</footer>
+
+
+    <script>
+const header = document.getElementById('main-header');
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 100) {       
+        header.classList.add('shrink');
+    } else {
+        header.classList.remove('shrink');
+    }
+});
+</script>
+
+</body>
+</html>

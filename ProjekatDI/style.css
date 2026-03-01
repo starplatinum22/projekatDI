@@ -1,0 +1,263 @@
+
+
+:root {
+  --pink: #ff1fae;
+  --blue: #00b3ff;
+  --yellow: #ffd500;
+  --purple: #6a00ff;
+  --black: #0a0a0a;
+}
+
+body {
+    margin: 0;
+    font-family: 'Sekuya', sans-serif;
+    color: white;
+    background: black;
+}
+.jojo{
+  height: 150px;
+}
+
+
+.naslov {
+    height: 100vh;
+    background: url("AAAABb9qsBQH91gC1wPelidMCUJT_0RXlnID3UhJOGN8qqky8RrYz8DwjyPrdg7Khfxjsj2njd_d4LGs3aU2D8JE_bGQFq1S51-bDxd6.jpg") no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+.naslov::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 600px; 
+    background: linear-gradient(to bottom, rgba(209, 178, 0, 0) 0%, rgb(255, 196, 0) 100%);
+}
+.naslov h1 {
+    font-family: 'Sekuya', sans-serif;
+    font-size: 100px;
+    letter-spacing: 40px;
+    text-transform: uppercase;
+    filter:  drop-shadow(0 0 10px var(--pink)) drop-shadow(0 0 15px var(--blue));;
+}
+
+.naslov h2 {
+    font-size: 32px;
+    margin-top: 10px;
+    letter-spacing: 15px;
+    text-shadow: 6px 6px 10px rgb(184, 141, 0);
+}
+
+
+
+.rsvp {
+    padding: 300px;
+    background: black;
+    text-align: center;
+    color: rgb(209, 160, 0);
+}
+
+.rsvp h2 {
+    font-size: 46px;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+input, select {
+    width: 300px;
+    padding: 12px;
+    border-color: #ffc400;
+    font-size: 15px;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 15px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    letter-spacing: 2px;
+    transition: 0.67s;
+}
+
+button:hover {
+    background: rgb(238, 178, 0);
+    color: black;
+}
+.eventinfo {
+    background: linear-gradient( rgb(255, 196, 0),rgb(255, 153, 0));
+    padding: 210px;
+    text-align: center;
+}
+
+
+.eventinfo h2 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.eventinfo p {
+    font-size: 23px;
+    margin-bottom: 40px;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 100px;
+}
+.date:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+.location:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+.dresscode:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.date{
+   
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.location{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.dresscode{
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+.details h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: linear-gradient( #0a0a0a, #1a1a1a);
+    padding: 60px 10%;
+    color: var(--yellow);
+    font-family: 'Oswald', sans-serif;
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.footerlogo img {
+    height: 80px;
+    filter: drop-shadow(0 0 10px var(--pink)) drop-shadow(0 0 15px var(--blue));
+}
+
+.footerlinks {
+    display: flex;
+    gap: 30px;
+}
+
+.footerlinks a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+.footersocials {
+    display: flex;
+    gap: 20px;
+}
+
+.footersocials img {
+    width: 30px;
+    height: 30px;
+    filter: drop-shadow(0 0 10px var(--pink)) drop-shadow(0 0 15px var(--blue));
+   
+}
+
+.footercredit {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+
+
+#main-header {
+    display: flex;           /* align logo and nav horizontally */
+    justify-content: space-between; /* logo left, nav right */
+    align-items: center;     /* vertical centering */
+    position: fixed;
+    width: 100%;
+    height: 150px;
+    background: transparent;
+    transition: all 0.3s ease;
+    z-index: 67;
+}
+
+/* Shrink header on scroll (already added earlier) */
+#main-header.shrink {
+    height: 80px;
+    background: rgb(0, 0, 0);
+}
+
+/* Logo */
+#main-header .jojo {
+    height: 120px;
+    transition: all 0.3s ease;
+}
+
+#main-header.shrink .jojo {
+    height: 80px;
+}
+
+
+.nav {
+    display: flex;
+    gap: 30px;              
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-family: 'Sekuya', sans-serif;
+    font-size: 18px;
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+.nav a:hover {
+    color: var(--pink);
+    text-shadow: 5px 10px 15px var(--pink), 5px 10px 15px var(--blue); 
+}
